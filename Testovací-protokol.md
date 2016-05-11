@@ -1,0 +1,1 @@
+Odkaz na [Google Disk](https://docs.google.com/document/d/1L7z7s5Yw2GociTm9_HD52ZyqVQKN85D2BU3D7nVx02U/edit?usp=sharing)
